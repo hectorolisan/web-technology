@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/icons/32.png" />
+    <title>Web Technology</title>
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body class="flex w-104 flex-col gap-2 p-3">
+    <header class="flex items-center gap-2">
+      <img src="/icons/48.png" alt="" width="24" height="24" />
+      <h1 class="flex-1 text-base">Web Technology</h1>
+      <button
+        id="copy"
+        disabled
+        type="button"
+        class="rounded-md bg-primary px-3 py-1.5 text-xs font-medium text-primary-foreground transition-opacity hover:opacity-90 disabled:opacity-60"
+      >
+        Copiar lista
+      </button>
+    </header>
+
+    <main class="flex flex-col gap-2">
+      <p id="status" role="status" class="text-xs text-muted-foreground">Analizando la página…</p>
+      <!-- the scroll goes outside: columns with a maximum height grow sideways -->
+      <div class="max-h-112 scrollbar-thin overflow-y-auto">
+        <div id="results" class="columns-2 gap-2"></div>
+      </div>
+    </main>
+
+    <footer
+      class="flex flex-wrap items-center justify-center gap-1.5 border-t pt-2 font-mono text-[10px] text-muted-foreground"
+    >
+      <svg width="13" height="12" viewBox="0 0 13 12" aria-hidden="true" class="shrink-0">
+        <clipPath id="heart-canarias">
+          <path
+            d="M2 0h3v1H2zm6 0h3v1H8zM1 1h5v1H1zm6 0h5v1H7zM0 2h13v1H0zm0 1h13v1H0zm0 1h13v1H0zm1 1h11v1H1zm1 1h9v1H2zm1 1h7v1H3zm1 1h5v1H4zm1 1h3v1H5zm1 1h1v1H6z"
+          />
+        </clipPath>
+        <g clip-path="url(#heart-canarias)">
+          <path fill="#fff" d="M0 0h4v12H0z" />
+          <path fill="#0768a9" d="M4 0h5v12H4z" />
+          <path fill="#fc0" d="M9 0h4v12H9z" />
+        </g>
+      </svg>
+      Desarrollado por
+      <a
+        href="https://hectorolisan.dev/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="underline decoration-1 underline-offset-2 transition-colors hover:text-foreground"
+        >hectorolisan</a
+      >
+      <span aria-hidden="true">·</span>
+      <a
+        href="https://github.com/hectorolisan/web-technology"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-1 rounded-md border px-1.5 py-0.5 transition-colors hover:bg-muted hover:text-foreground"
+      >
+        <svg
+          class="size-3"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="m18 16 4-4-4-4" />
+          <path d="m6 8-4 4 4 4" />
+          <path d="m14.5 4-5 16" />
+        </svg>
+        Código
+      </a>
+    </footer>
+  </body>
+</html>
