@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Web Technology",
+  "version": "1.0.0",
+  "description": "Descubre con qué tecnologías está hecha una web y sus versiones: CMS, frameworks, librerías, servidores, analítica y más.",
+  "homepage_url": "https://github.com/hectorolisan/web-technology",
+  "minimum_chrome_version": "140",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Ver tecnologías"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["cookies", "scripting", "storage", "webRequest"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'"
+  }
+}
